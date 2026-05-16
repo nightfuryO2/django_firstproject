@@ -1,0 +1,11 @@
+pip install pipenv: Virtual env that will store all the version the we use in the application
+pipenv install django : create virtual env and add django to it.
+pipenv shell : to create the virtual env
+- app in django is a collection of functionalities that focus on a particular aspect on our overall project
+app for auth, app blogpost etc.
+web framework -> Defines the structure for writing the code on web. Different from libraries like react
+
+MVT
+Modal -> How the data is structure, stored and retrieved and deals with database part aswell.
+View -> Deals with user interfaces of the applications, Logic part of the application.
+Template - What the user actually sees.
